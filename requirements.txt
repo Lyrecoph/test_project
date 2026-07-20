@@ -2,7 +2,7 @@ annotated-types==0.7.0
 asgiref==3.8.1
 cffi==1.17.1
 contextlib2==21.6.0
-cryptography==44.0.0
+cryptography==48.0.1
 dj-database-url==2.3.0
 Django==5.1.4
 django-cors-headers==4.6.0
